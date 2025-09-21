@@ -1,0 +1,107 @@
+/* General Page Styling */
+body {
+  font-family: Arial, sans-serif;
+  background: #eaf4f4; /* soft teal background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  background: #ffffff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  transition: background 0.3s, color 0.3s;
+  max-width: 400px;
+  width: 90%;
+}
+
+/* Timer Display */
+#display {
+  font-size: 3rem;
+  margin: 20px 0;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #003049; /* deep navy */
+  word-wrap: break-word;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.buttons button {
+  flex: 1 1 45%; 
+  min-width: 100px;
+  margin: 5px 0;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+#start { background: #38b000; color: #fff; }  /* Fresh green */
+#stop { background: #e63946; color: #fff; }   /* Coral red */
+#reset { background: #457b9d; color: #fff; }  /* Muted blue */
+#lap { background: #ffb703; color: #fff; }    /* Golden yellow */
+#toggle-theme { background: #6a4c93; color: #fff; } /* Purple accent */
+
+.buttons button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Laps */
+#laps {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  text-align: left;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+#laps li {
+  background: #f1faee;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 6px;
+  color: #1d3557;
+}
+
+/* Dark Mode */
+body.dark {
+  background: #1d1f27;
+  color: #eee;
+}
+
+body.dark .container {
+  background: #2c2e3a;
+}
+
+body.dark #laps li {
+  background: #3a3d4a;
+}
+
+/* 📱 Responsive adjustments */
+@media (max-width: 500px) {
+  #display {
+    font-size: 2.2rem;
+  }
+  .buttons button {
+    flex: 1 1 100%; 
+  }
+}
